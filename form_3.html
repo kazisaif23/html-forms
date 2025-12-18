@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+<body>
+
+    <h2>Job Application Form</h2>
+
+    <form action="#" method="post">
+
+        <!-- Full Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <!-- Phone -->
+        <label for="phone">Phone Number:</label>
+        <input type="number" id="phone" name="phone" required>
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <!-- Position -->
+        <label for="position">Position Applied For:</label>
+        <select id="position" name="position" required>
+            <option value="">Select Position</option>
+            <option value="developer">Web Developer</option>
+            <option value="designer">Designer</option>
+            <option value="manager">Project Manager</option>
+        </select>
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <!-- Skills -->
+        <label>Skills:</label>
+        <input type="checkbox" name="skills" value="html"> HTML
+        <input type="checkbox" name="skills" value="css"> CSS
+        <input type="checkbox" name="skills" value="js"> JavaScript
+        <br><br>
+
+        <!-- Experience -->
+        <label for="experience">Years of Experience:</label>
+        <select id="experience" name="experience">
+            <option value="">Select</option>
+            <option value="0-1">0-1</option>
+            <option value="2-4">2-4</option>
+            <option value="5+">5+</option>
+        </select>
+        <br><br>
+
+        <!-- Cover Letter -->
+        <label for="cover">Cover Letter:</label>
+        <br>
+        <textarea id="cover" name="cover" rows="5" cols="40"></textarea>
+        <br><br>
+
+        <!-- Agreement -->
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I confirm that the information provided is correct</label>
+        <br><br>
+
+        <!-- Submit -->
+        <button type="submit">Apply</button>
+
+    </form>
+
+</body>
+</html>
